@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+</head>
+<body>
+    <form>
+        <!--here we are creating a payment form-->
+        <h1>Payment Form</h1>
+        <hr>
+        <p>All requied field is marked with '*'</p>
+        <!--using the required feild for all must data-->
+
+        <!--payment form is divided in two parts: person/contract information and card information-->
+        <!--contract information requied the :- name,gender,address,email,pincode-->
+        <!--here we are usig different types of <input type>-->
+        <h3>Contract Information:-</h3>
+
+        <!--here we used text input type for name-->
+        <p> Name: *<input type="text" name="name" id="name" required></p>
+
+        <!--fieldset for creating a box section-->
+        <fieldset>
+            <p>
+                <legend>Gender:*</legend><!--for proving the title to box-->
+                <!--using the radio input type for providing the multiple options to choose one-->
+                Male <input type="radio" name="gender" id="male" required>
+                Female <input type="radio" name="gender" id="female" required>
+            </p>
+        </fieldset>
+
+        <p>
+            <!-- textarea is for the larger input-->
+            Address:<textarea name="Address" id="address" cols="50" rows="8"></textarea>
+        </p>
+        <!--email input type for verify the email format-->
+        <p>Email:*<input type="email" name="email" id="email" required</p>
+
+        <p>Pincode:*<input type="number" name="pincode" id="pincode" required</p>
+
+        <hr>
+        <h3>Payment Information:-</h3>
+
+        <!--select is to provide the drop down option to the user-->
+        <p>Card Type:*  
+            <select name="card_type" id="card_type" required>
+                <option value="">-Select a card_type-</option>
+                <option value="Visa">Visa</option>
+                <option value="rupal">rupal</option>
+                <option value="mastercard">mastercard</option>
+            </select>
+        </p>
+         
+        <p>Card_number:* <input type="number" name="card_no" id="card_no" required></p>
+
+        <!--date input type for the date format-->
+        <p>Expiration date:* <input type="date" name="expiration_date" id="expiration_date" required></p>
+
+        <!--using the password input type for the providing the privacy to user sensitive data-->
+        <p> CVV:* <input type="password" name="cvv" id="cvv" required </p>
+        
+        <!--for submit button-->
+        <br>
+        <br>
+        <input type="submit" value="Pay Now">
+    </form>
+</body>
+</html>
